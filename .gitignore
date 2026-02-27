@@ -1,0 +1,10 @@
+qb
+*.out
+*.exe
+*.o
+*.obj
+
+.DS_Store
+.vscode/
+.idea/
+.clangd
